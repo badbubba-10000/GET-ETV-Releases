@@ -8,8 +8,8 @@
 
 Free, customizable entertainment for Windows, Android, Android TV and Google TV, with a Navy-inspired identity.
 
-![Version](https://img.shields.io/badge/Version-2.13.0-blue)
-![Build](https://img.shields.io/badge/Build-16-blue)
+![Version](https://img.shields.io/badge/Version-2.14.0-blue)
+![Build](https://img.shields.io/badge/Build-17-blue)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 ![License](https://img.shields.io/badge/License-GPLv3-green)
@@ -37,15 +37,15 @@ GET ETV does not supply IPTV subscriptions or entertainment content. Bring your 
 
 | Information | Details |
 |---|---|
-| Stable version | 2.13.0 |
+| Stable version | 2.14.0 |
 | Build | 16 |
-| Release name | Entertainment & Appearance Evolution Update |
-| Release tag | `v2.13.0+16` |
+| Release name | Adaptive Experience Update |
+| Release tag | `v2.14.0+17` |
 | Distribution | GitHub Releases |
 | License | GNU GPLv3 |
 | Price | Free |
 
-## What's New in Build 16
+## What's New in Build 17
 
 - Full vertically scrollable Movies and Series catalogs, including category browsing.
 - Twelve catalog presentation modes and independent Movies and Series layout preferences.
@@ -55,7 +55,7 @@ GET ETV does not supply IPTV subscriptions or entertainment content. Bring your 
 - Optional appearance-only update reset and clearer factory reset controls.
 - Catalog, download interface and navigation improvements.
 
-See the [release notes](https://github.com/badbubba-10000/GET-ETV-Releases/releases/tag/v2.13.0%2B16) for details.
+See the [release notes](https://github.com/badbubba-10000/GET-ETV-Releases/releases/tag/v2.14.0%2B16) for details.
 
 ## Features
 
@@ -131,7 +131,7 @@ Android 8.0 (API 26) or newer is required. Device, playback and provider compati
 
 ## Installation
 
-Download from the [official Releases page](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest). Each release provides one Windows installer and one universal Android APK; separate mobile and TV APKs are no longer distributed for Build 16.
+Download from the [official Releases page](https://github.com/badbubba-10000/GET-ETV-Releases/releases/latest). Each release provides one Windows installer and one universal Android APK; separate mobile and TV APKs are no longer distributed for Build 17.
 
 ### Windows
 
@@ -160,8 +160,8 @@ Each release provides individual `.sha256` files and a combined `SHA256SUMS.txt`
 For example, in PowerShell, from the folder containing the downloaded file:
 
 ```powershell
-Get-FileHash .\GET-ETV-2.13.0-Build-16-Setup.exe -Algorithm SHA256
-Get-FileHash .\GET-ETV-2.13.0-Build-16.apk -Algorithm SHA256
+Get-FileHash .\GET-ETV-2.14.0-Build-17-Setup.exe -Algorithm SHA256
+Get-FileHash .\GET-ETV-2.14.0-Build-17.apk -Algorithm SHA256
 ```
 
 Compare the results with the published checksums. If they differ, do not install the file.
@@ -197,3 +197,44 @@ For reproducible problems, use [GitHub Issues](https://github.com/badbubba-10000
 Free. Customizable. Navy-inspired.
 
 </div>
+
+<!-- BUILD17-SUPPORT-START -->
+## Adaptive Experience Update - 2.14.0+17 (Beta)
+
+| Platform | Channel | Download |
+|---|---|---|
+| Windows x64 | Beta | [GET-ETV-2.14.0-Build-17-Setup.exe](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17-Setup.exe) |
+| Android universal | Beta | [GET-ETV-2.14.0-Build-17.apk](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17.apk) |
+
+[Checksums](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/SHA256SUMS.txt) | [Corresponding source](https://github.com/badbubba-10000/GET-ETV-Releases/releases/download/v2.14.0+17/GET-ETV-2.14.0-Build-17-Corresponding-Source.zip)
+
+## Installation and updates
+
+**Windows:** Download the Setup EXE, close the running application, run setup and review the legal notice and license. Back up important settings before updating.
+
+**Android / Android TV / Google TV:** Download the universal APK from this repository. On compatible devices, allow installation from the trusted app used to open the APK. Install over the existing signed application if compatible; do not uninstall first without a backup.
+
+**Beta updates:** These releases are prereleases. If the app offers a beta update channel, enable it to receive beta updates; otherwise download the matching package manually. Never install the other edition as an update.
+
+## Frequently asked questions and troubleshooting
+
+| Question or problem | What to try |
+|---|---|
+| Does GET ETV include subscriptions or channels? | No. Supply your own authorized playlist or provider account. |
+| My playlist says expired. | Verify the expiration with your IPTV provider. The app cannot renew a provider subscription. |
+| My playlist is stuck syncing. | Allow large libraries time to load. If progress is frozen, close and reopen the app, then retry syncing. |
+| My playlist will not load. | Check the provider URL, credentials, internet connection and provider service status. |
+| One channel or movie will not play. | Try another stream. If only one fails, ask your provider about that stream. |
+| Playback buffers. | Check the network, try another stream and restart the app. |
+| TV guide is empty. | Refresh the EPG and confirm your provider supplies guide data. |
+| Artwork is missing. | Refresh the library and check metadata settings and network access. |
+| Settings are not syncing. | Check your sync account, connection and selected sync options. |
+| APK will not install. | Check device compatibility, storage, package signature and permission to install from the trusted source. |
+| How do I report a problem? | Include version, platform, steps to reproduce and sanitized diagnostics. Never post passwords, tokens or playlist URLs containing credentials. |
+| Is this a finished release? | No. It is beta software; bugs and compatibility issues remain possible. |
+
+## Privacy and licensing
+
+Review the application Legal & Privacy notice and applicable license documents. IPTV content is not included. Back up settings before resetting data. Applicable GPL rights and third-party license terms remain unaffected. Source and checksums are linked above.
+
+<!-- BUILD17-SUPPORT-END -->
